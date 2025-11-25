@@ -1,0 +1,6 @@
+transformers
+numpy
+tqdm
+seqeval
+joblib
+sklearn-crfsuite
